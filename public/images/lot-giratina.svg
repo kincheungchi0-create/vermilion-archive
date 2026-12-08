@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 315" width="420" height="315">
+  <defs>
+    <radialGradient id="giVoid" cx="50%" cy="48%" r="76%">
+      <stop offset="0%" stop-color="#991B1B"/>
+      <stop offset="42%" stop-color="#3B0764"/>
+      <stop offset="100%" stop-color="#09040E"/>
+    </radialGradient>
+  </defs>
+  <rect width="420" height="315" fill="url(#giVoid)"/>
+  <!-- Distortion World Floating Platforms & Geometric Fractals -->
+  <g stroke="#F59E0B" stroke-width="1.5" opacity="0.7">
+    <polygon points="28,68 92,48 112,84 50,104" fill="#1E1B4B"/>
+    <polygon points="318,46 394,68 370,110 296,86" fill="#311042"/>
+    <polygon points="34,218 110,198 134,252 52,272" fill="#270E37"/>
+    <polygon points="304,228 386,204 402,258 322,278" fill="#1F1235"/>
+  </g>
+  <!-- Distortion Rift Rings -->
+  <ellipse cx="210" cy="156" rx="142" ry="62" fill="none" stroke="#FB7185" stroke-width="2" stroke-dasharray="10 8" transform="rotate(-14 210 156)"/>
+  <ellipse cx="210" cy="156" rx="112" ry="44" fill="none" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="6 10" transform="rotate(18 210 156)"/>
+  <!-- Shadow Winged Leviathan -->
+  <g transform="translate(108, 66)">
+    <!-- Shadow Tendril Wings -->
+    <path d="M88 86 C38 42, -16 32, -48 64 C-12 72, 16 96, 44 114 Z" fill="#18181B" stroke="#E11D48" stroke-width="3"/>
+    <path d="M118 86 C168 42, 222 32, 254 64 C218 72, 190 96, 162 114 Z" fill="#18181B" stroke="#E11D48" stroke-width="3"/>
+    <circle cx="-36" cy="58" r="5" fill="#E11D48"/>
+    <circle cx="242" cy="58" r="5" fill="#E11D48"/>
+    <!-- Serpentine Armored Body -->
+    <path d="M78 88 C62 132, 86 174, 102 198 C126 172, 146 132, 128 88 Z" fill="#52525B"/>
+    <!-- Golden Rib Plates -->
+    <path d="M74 112 Q103 128 132 112" fill="none" stroke="#FBBF24" stroke-width="6" stroke-linecap="round"/>
+    <path d="M78 138 Q103 152 128 138" fill="none" stroke="#FBBF24" stroke-width="6" stroke-linecap="round"/>
+    <path d="M84 162 Q103 174 122 162" fill="none" stroke="#FBBF24" stroke-width="5" stroke-linecap="round"/>
+    <!-- Golden Crown & Crimson Eyes -->
+    <polygon points="82,78 68,40 94,64 103,32 112,64 138,40 124,78" fill="#FBBF24"/>
+    <ellipse cx="103" cy="84" rx="22" ry="18" fill="#27272A"/>
+    <circle cx="94" cy="84" r="3.8" fill="#F43F5E"/>
+    <circle cx="112" cy="84" r="3.8" fill="#F43F5E"/>
+  </g>
+</svg>

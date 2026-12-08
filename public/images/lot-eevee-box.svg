@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 315" width="420" height="315">
+  <defs>
+    <linearGradient id="evBox" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E1065"/>
+      <stop offset="52%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="evGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="315" fill="#0B0D12"/>
+  <polygon points="88,82 290,54 348,100 146,132" fill="#4C1D95" stroke="#A78BFA" stroke-width="1.5"/>
+  <polygon points="88,82 146,132 146,262 88,212" fill="url(#evBox)" stroke="#C4B5FD" stroke-width="1.5"/>
+  <polygon points="146,132 348,100 348,234 146,262" fill="url(#evBox)" stroke="#DDD6FE" stroke-width="1.5"/>
+  <polygon points="146,162 348,130 348,160 146,192" fill="url(#evGold)" opacity="0.94"/>
+  <circle cx="247" cy="162" r="25" fill="#1E1B4B" stroke="#FDE68A" stroke-width="2.5"/>
+  <path d="M234 162 L247 148 L260 162 L247 176 Z" fill="#F59E0B"/>
+  <line x1="166" y1="134" x2="198" y2="254" stroke="#FFFFFF" stroke-width="3.5" opacity="0.24"/>
+  <text x="247" y="224" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="13.5" font-weight="bold" letter-spacing="2">S6a EEVEE HEROES</text>
+</svg>

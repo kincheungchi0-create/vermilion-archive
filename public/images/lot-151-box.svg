@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 315" width="420" height="315">
+  <defs>
+    <linearGradient id="svBox" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9F1239"/>
+      <stop offset="50%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#4C0519"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="315" fill="#0B0D12"/>
+  <polygon points="88,82 290,54 348,100 146,132" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="88,82 146,132 146,262 88,212" fill="url(#svBox)" stroke="#FDA4AF" stroke-width="1.5"/>
+  <polygon points="146,132 348,100 348,234 146,262" fill="url(#svBox)" stroke="#FECDD3" stroke-width="1.5"/>
+  <circle cx="247" cy="168" r="35" fill="#FFFFFF" stroke="#0B0D12" stroke-width="3.2"/>
+  <path d="M212 168 A35 35 0 0 1 282 168 Z" fill="#E11D48" stroke="#0B0D12" stroke-width="3.2"/>
+  <circle cx="247" cy="168" r="9.5" fill="#FFFFFF" stroke="#0B0D12" stroke-width="3.2"/>
+  <line x1="170" y1="132" x2="204" y2="252" stroke="#FFFFFF" stroke-width="4" opacity="0.25"/>
+  <text x="247" y="228" text-anchor="middle" fill="#FFF1F2" font-family="monospace" font-size="14" font-weight="bold" letter-spacing="2">SV2a · 151 JAPANESE</text>
+</svg>

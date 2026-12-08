@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 315" width="420" height="315">
+  <defs>
+    <linearGradient id="luSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#040D21"/>
+      <stop offset="52%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#082042"/>
+    </linearGradient>
+    <linearGradient id="luWing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="315" fill="url(#luSky)"/>
+  <polygon points="178,0 256,0 338,315 100,315" fill="#BAE6FD" opacity="0.16"/>
+  <circle cx="218" cy="56" r="30" fill="#E0F2FE" opacity="0.9"/>
+  <!-- Silver Ocean Guardian -->
+  <g transform="translate(94, 54)">
+    <path d="M104 96 C68 44, 18 22, -30 38 C-4 68, 18 98, 52 124 Z" fill="url(#luWing)"/>
+    <path d="M132 92 C176 40, 228 20, 282 36 C254 66, 228 96, 186 124 Z" fill="url(#luWing)"/>
+    <polygon points="108,80 118,58 128,80" fill="#1E3A8A"/>
+    <polygon points="106,102 118,84 130,102" fill="#1E3A8A"/>
+    <path d="M100 94 C88 134, 90 176, 120 198 C150 176, 152 134, 136 94 Z" fill="url(#luWing)"/>
+    <path d="M110 112 C104 138, 108 166, 120 180 C132 166, 136 138, 130 112 Z" fill="#2563EB"/>
+    <path d="M110 96 C102 64, 110 38, 124 30 C136 38, 140 64, 130 96 Z" fill="#F8FAFC"/>
+    <path d="M114 44 L102 32 L120 42 Z" fill="#1E3A8A"/>
+    <path d="M126 44 L138 32 L124 42 Z" fill="#1E3A8A"/>
+    <circle cx="116" cy="50" r="2.2" fill="#0F172A"/>
+    <circle cx="126" cy="50" r="2.2" fill="#0F172A"/>
+  </g>
+  <!-- Tempest Waves -->
+  <path d="M0 238 C62 204, 118 260, 188 224 C250 194, 310 256, 420 216 L420 315 L0 315 Z" fill="#0E3A6B"/>
+  <path d="M0 260 C72 232, 146 282, 224 248 C298 216, 354 268, 420 244 L420 315 L0 315 Z" fill="#071E3D"/>
+  <path d="M20 236 C60 214, 92 236, 118 242" fill="none" stroke="#E0F2FE" stroke-width="3.2" stroke-linecap="round" opacity="0.78"/>
+  <path d="M236 228 C272 212, 312 234, 344 238" fill="none" stroke="#E0F2FE" stroke-width="3.2" stroke-linecap="round" opacity="0.78"/>
+</svg>

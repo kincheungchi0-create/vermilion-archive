@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 315" width="420" height="315">
+  <defs>
+    <radialGradient id="umSky" cx="56%" cy="32%" r="78%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="40%" stop-color="#1E3A8A"/>
+      <stop offset="78%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#040712"/>
+    </radialGradient>
+    <radialGradient id="umMoon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="60%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="420" height="315" fill="url(#umSky)"/>
+  <!-- Painterly Starry Sky Swirls -->
+  <g fill="none" stroke="#93C5FD" stroke-linecap="round" opacity="0.32">
+    <path d="M16 44 C64 20, 108 56, 148 38" stroke-width="6"/>
+    <path d="M22 68 C72 48, 118 82, 162 60" stroke-width="3.5"/>
+    <path d="M286 50 C328 32, 368 62, 404 44" stroke-width="6"/>
+    <path d="M294 76 C334 60, 372 86, 408 72" stroke-width="3.5"/>
+    <circle cx="238" cy="96" r="82" stroke-width="2.2" stroke-dasharray="16 12"/>
+    <circle cx="238" cy="96" r="104" stroke-width="1.6" stroke-dasharray="10 16"/>
+  </g>
+  <!-- Radiant Full Moon -->
+  <circle cx="238" cy="96" r="78" fill="url(#umMoon)" opacity="0.48"/>
+  <circle cx="238" cy="96" r="48" fill="#FEF9C3"/>
+  <circle cx="222" cy="84" r="10" fill="#FDE047" opacity="0.45"/>
+  <circle cx="256" cy="112" r="13" fill="#FDE047" opacity="0.38"/>
+  <!-- Gothic Spire Skyline -->
+  <polygon points="0,315 0,224 52,190 104,224 104,315" fill="#090D1A"/>
+  <polygon points="86,315 86,242 150,208 214,242 214,315" fill="#111827"/>
+  <polygon points="196,315 196,190 238,146 280,190 280,315" fill="#060913"/>
+  <polygon points="270,315 270,232 336,198 406,232 420,224 420,315" fill="#0D1426"/>
+  <!-- Glowing Amber Windows -->
+  <g fill="#FBBF24" opacity="0.9">
+    <rect x="44" y="242" width="11" height="18" rx="2"/>
+    <rect x="144" y="256" width="12" height="20" rx="2"/>
+    <rect x="322" y="248" width="11" height="18" rx="2"/>
+    <rect x="346" y="248" width="11" height="18" rx="2"/>
+  </g>
+  <!-- Moonlit Fox Reaching Toward the Moon -->
+  <g transform="translate(182, 92)">
+    <path d="M38 72 C70 62, 82 36, 66 18 C54 24, 50 46, 36 58 Z" fill="#090B12" stroke="#FACC15" stroke-width="2.2"/>
+    <path d="M22 76 C24 52, 40 44, 52 58 C56 68, 50 86, 22 86 Z" fill="#090B12"/>
+    <path d="M46 52 C56 40, 66 28, 72 22" stroke="#090B12" stroke-width="6.5" stroke-linecap="round"/>
+    <circle cx="40" cy="42" r="12" fill="#090B12"/>
+    <path d="M34 33 C24 14, 22 4, 30 2 C36 10, 38 24, 40 32 Z" fill="#090B12"/>
+    <path d="M42 32 C48 12, 58 4, 62 6 C58 18, 50 28, 46 34 Z" fill="#090B12"/>
+    <!-- Luminous Golden Rings & Crimson Eye -->
+    <ellipse cx="30" cy="14" rx="4.2" ry="2.2" fill="none" stroke="#FDE047" stroke-width="2" transform="rotate(-20 30 14)"/>
+    <circle cx="40" cy="36" r="3.2" fill="none" stroke="#FDE047" stroke-width="1.8"/>
+    <circle cx="34" cy="68" r="5" fill="none" stroke="#FDE047" stroke-width="2.2"/>
+    <circle cx="46" cy="41" r="2.4" fill="#E11D48"/>
+  </g>
+  <g fill="#FEF9C3">
+    <circle cx="48" cy="36" r="2.2"/><circle cx="116" cy="52" r="1.6"/><circle cx="360" cy="38" r="2.4"/>
+    <circle cx="328" cy="100" r="1.8"/><circle cx="76" cy="124" r="2.2"/>
+  </g>
+</svg>

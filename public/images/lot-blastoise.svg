@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 315" width="420" height="315">
+  <defs>
+    <radialGradient id="blBg" cx="50%" cy="46%" r="74%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="48%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#082F49"/>
+    </radialGradient>
+  </defs>
+  <rect width="420" height="315" fill="url(#blBg)"/>
+  <g fill="none" stroke="#BAE6FD" opacity="0.36">
+    <circle cx="210" cy="158" r="124" stroke-width="8" stroke-dasharray="52 24"/>
+    <circle cx="210" cy="158" r="94" stroke-width="5" stroke-dasharray="34 18"/>
+  </g>
+  <!-- Hydro Cannon Blasts -->
+  <path d="M148 110 L26 54 L46 92 L146 126 Z" fill="#E0F2FE" opacity="0.9"/>
+  <path d="M272 110 L394 54 L374 92 L274 126 Z" fill="#E0F2FE" opacity="0.9"/>
+  <rect x="140" y="88" width="24" height="46" rx="6" fill="#94A3B8" transform="rotate(-32 152 111)"/>
+  <rect x="256" y="88" width="24" height="46" rx="6" fill="#94A3B8" transform="rotate(32 268 111)"/>
+  <ellipse cx="210" cy="174" rx="74" ry="80" fill="#92400E" stroke="#FDE68A" stroke-width="5"/>
+  <ellipse cx="210" cy="184" rx="52" ry="58" fill="#FEF3C7"/>
+  <circle cx="210" cy="118" r="36" fill="#2563EB"/>
+  <polygon points="180,104 172,78 194,96" fill="#2563EB"/>
+  <polygon points="240,104 248,78 226,96" fill="#2563EB"/>
+  <circle cx="195" cy="114" r="4.2" fill="#FFF"/><circle cx="195" cy="114" r="2.2" fill="#0B0D12"/>
+  <circle cx="225" cy="114" r="4.2" fill="#FFF"/><circle cx="225" cy="114" r="2.2" fill="#0B0D12"/>
+  <g fill="#E0F2FE" opacity="0.82">
+    <circle cx="88" cy="174" r="5.5"/><circle cx="338" cy="176" r="6"/><circle cx="128" cy="254" r="4.5"/><circle cx="292" cy="256" r="4.5"/>
+  </g>
+</svg>

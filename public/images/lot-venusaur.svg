@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 315" width="420" height="315">
+  <defs>
+    <radialGradient id="vnBg" cx="50%" cy="38%" r="76%">
+      <stop offset="0%" stop-color="#D9F99D"/>
+      <stop offset="35%" stop-color="#22C55E"/>
+      <stop offset="72%" stop-color="#14532D"/>
+      <stop offset="100%" stop-color="#052E16"/>
+    </radialGradient>
+  </defs>
+  <rect width="420" height="315" fill="url(#vnBg)"/>
+  <!-- Solar Beam Rays -->
+  <polygon points="150,0 270,0 320,315 100,315" fill="#FEF9C3" opacity="0.22"/>
+  <!-- Giant Tropical Leaves -->
+  <path d="M210 144 C136 98, 68 114, 42 162 C96 164, 152 174, 210 156 Z" fill="#15803D" stroke="#86EFAC" stroke-width="2"/>
+  <path d="M210 144 C284 98, 352 114, 378 162 C324 164, 268 174, 210 156 Z" fill="#15803D" stroke="#86EFAC" stroke-width="2"/>
+  <!-- Blooming Crimson Flower Canopy -->
+  <ellipse cx="164" cy="112" rx="44" ry="26" fill="#E11D48" transform="rotate(-22 164 112)"/>
+  <ellipse cx="256" cy="112" rx="44" ry="26" fill="#E11D48" transform="rotate(22 256 112)"/>
+  <ellipse cx="210" cy="86" rx="46" ry="28" fill="#F43F5E"/>
+  <circle cx="210" cy="108" r="22" fill="#FBBF24"/>
+  <!-- Spotted Petals -->
+  <g fill="#FFE4E6" opacity="0.75">
+    <circle cx="152" cy="106" r="4"/><circle cx="176" cy="118" r="3.5"/><circle cx="246" cy="116" r="4"/>
+    <circle cx="268" cy="106" r="3.5"/><circle cx="204" cy="78" r="4.5"/><circle cx="222" cy="84" r="3.5"/>
+  </g>
+  <!-- Armored Botanical Body -->
+  <ellipse cx="210" cy="204" rx="82" ry="56" fill="#0D9488"/>
+  <ellipse cx="210" cy="196" rx="56" ry="38" fill="#14B8A6"/>
+  <circle cx="186" cy="192" r="5" fill="#F43F5E"/><circle cx="187" cy="191" r="2" fill="#FFF"/>
+  <circle cx="234" cy="192" r="5" fill="#F43F5E"/><circle cx="235" cy="191" r="2" fill="#FFF"/>
+  <path d="M180 214 Q210 230 240 214" fill="none" stroke="#042F2E" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Floating Pollen Spores -->
+  <g fill="#FEF08A">
+    <circle cx="76" cy="68" r="3.2"/><circle cx="348" cy="72" r="3.4"/><circle cx="96" cy="242" r="2.8"/><circle cx="326" cy="248" r="3"/>
+  </g>
+</svg>

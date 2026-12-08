@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 315" width="420" height="315">
+  <defs>
+    <radialGradient id="chBg" cx="65%" cy="46%" r="76%">
+      <stop offset="0%" stop-color="#FFF099"/>
+      <stop offset="22%" stop-color="#FF8C1A"/>
+      <stop offset="58%" stop-color="#B91C1C"/>
+      <stop offset="100%" stop-color="#140712"/>
+    </radialGradient>
+    <radialGradient id="chGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#FDE047" stop-opacity="0.8"/>
+      <stop offset="75%" stop-color="#F97316" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chWing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#042F2E"/>
+    </linearGradient>
+    <linearGradient id="chScale" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="55%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#7C2D12"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="315" fill="url(#chBg)"/>
+  <!-- Cosmos Starfield -->
+  <g fill="#FEF08A" opacity="0.72">
+    <circle cx="36" cy="34" r="2.2"/><circle cx="110" cy="24" r="1.5"/><circle cx="348" cy="38" r="2.4"/>
+    <circle cx="384" cy="96" r="1.7"/><circle cx="32" cy="170" r="2"/><circle cx="366" cy="240" r="2.2"/>
+    <path d="M88 54 L90 61 L97 63 L90 65 L88 72 L86 65 L79 63 L86 61 Z"/>
+    <path d="M320 62 L322 69 L329 71 L322 73 L320 80 L318 73 L311 71 L318 69 Z"/>
+    <path d="M274 236 L276 241 L281 243 L276 245 L274 250 L272 245 L267 243 L272 241 Z"/>
+  </g>
+  <!-- Swirling Flame Torrent -->
+  <circle cx="310" cy="138" r="102" fill="url(#chGlow)"/>
+  <path d="M196 116 C238 92, 284 74, 368 96 C334 116, 376 132, 412 126 C372 158, 336 164, 396 194 C330 198, 276 172, 206 138 Z" fill="#FBBF24" opacity="0.9"/>
+  <path d="M204 120 C248 106, 294 100, 356 116 C322 132, 352 150, 378 154 C324 166, 276 152, 208 130 Z" fill="#FEF9C3" opacity="0.95"/>
+  <!-- Sweeping Dragon Wings -->
+  <path d="M156 134 C112 58, 52 34, 18 54 C48 84, 46 118, 28 148 C68 136, 96 150, 118 178 Z" fill="url(#chWing)" stroke="#FB923C" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M190 124 C198 58, 238 28, 282 34 C262 66, 260 96, 274 118 C238 118, 214 128, 198 144 Z" fill="url(#chWing)" stroke="#FB923C" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Tail & Blazing Tip -->
+  <path d="M132 252 C78 264, 44 238, 38 202 C48 218, 70 226, 114 226" fill="none" stroke="#EA580C" stroke-width="15" stroke-linecap="round"/>
+  <path d="M36 204 C20 176, 32 142, 48 136 C46 158, 64 166, 56 196 C52 208, 40 212, 36 204 Z" fill="#FDE047"/>
+  <path d="M40 196 C32 180, 38 160, 48 156 C46 170, 56 176, 50 194 Z" fill="#FFFFFF" opacity="0.85"/>
+  <!-- Muscular Body & Belly -->
+  <path d="M146 126 C128 158, 112 204, 128 252 C152 284, 206 282, 226 248 C240 214, 214 160, 192 132 Z" fill="url(#chScale)"/>
+  <path d="M158 164 C148 194, 148 236, 166 258 C188 266, 208 252, 210 220 C208 188, 188 164, 158 164 Z" fill="#FDE68A"/>
+  <!-- Neck, Horns & Roaring Jaw -->
+  <path d="M154 136 C144 106, 154 74, 178 64 C200 56, 224 68, 230 86 C214 92, 206 104, 226 114 C206 122, 188 124, 182 140 Z" fill="url(#chScale)"/>
+  <polygon points="162,68 142,40 172,56" fill="#C2410C"/>
+  <polygon points="184,60 186,32 198,58" fill="#C2410C"/>
+  <circle cx="194" cy="80" r="4.5" fill="#FEF9C3"/>
+  <circle cx="195" cy="80" r="2.2" fill="#0B0D12"/>
+  <!-- Sparks -->
+  <g fill="#FDE047">
+    <circle cx="256" cy="84" r="3.2"/><circle cx="300" cy="186" r="2.8"/><circle cx="352" cy="208" r="3.4"/>
+    <circle cx="234" cy="224" r="2.2"/><circle cx="116" cy="108" r="2.6"/><circle cx="74" cy="186" r="2.2"/>
+  </g>
+</svg>
